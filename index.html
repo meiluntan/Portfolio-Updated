@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mei Lun Tan</title>
+<meta name="claude:search" content="A one-page professional portfolio for a Digital Enterprise Management student. Visitors read a short introduction, eight pieces of selected work with detailed bullet points, and contact links. Navy header and footer, white body, serif headings. Also called a personal website or online resume.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<style>
+/* Colours: change them here and the whole page updates */
+:root{color-scheme:light dark;--navy:#13294b;--bg:light-dark(#fff,#0d1726);--ink:light-dark(#17233a,#eef2f8);--soft:light-dark(#4a566b,#b3bfd1);--line:light-dark(#d5dae2,#2c3b53);--accent:light-dark(#0b6b66,#6fcfc5)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",Arial,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h2{font-size:34px}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:inherit}
+a:focus-visible{outline:3px solid #6fcfc5;outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+section{padding:64px 0}
+.button{display:inline-block;padding:11px 22px;border:1px solid #8fa0bb;border-radius:6px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.button.main{background:#fff;color:#13294b;border-color:#fff}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<style>
+header{background:var(--navy);color:#fff;padding-bottom:64px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:flex-end;padding:20px 0 40px}
+nav a{padding:10px 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1{font-size:clamp(42px,7vw,60px)}
+.degree{font-size:19px;color:#d3dcea;margin-top:16px}
+@media(max-width:760px){nav{justify-content:flex-start}}
+</style>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Selected work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1>Mei Lun Tan</h1>
+    <p class="degree">Honours Bachelor of Arts, Digital Enterprise Management<br>University of Toronto, expected June 2028</p>
+    <div class="buttons">
+      <a class="button main" href="mailto:meilun.tan@outlook.com">meilun.tan@outlook.com</a>
+      <a class="button" href="https://www.linkedin.com/in/mei-lun-tan">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ABOUT -->
+<style>
+#about .wrap{display:grid;grid-template-columns:260px 1fr;gap:20px 48px}
+#about p{font-size:19px;max-width:68ch}
+#about p + p{margin-top:16px}
+@media(max-width:760px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div>
+      <p>I'm a third-year student at the University of Toronto Mississauga, majoring in Digital Enterprise Management (DEM), with a strong interest in business strategy, technology consulting, and digital transformation. I enjoy exploring how businesses can leverage technology, data, and creative problem-solving to improve processes, address challenges, and create meaningful solutions.</p>
+      <p>Through academic projects and collaborative experiences, I've developed an interest in business analysis, strategic problem-solving, and digital project development. I'm always looking for opportunities to expand my skills, take on new challenges, and turn ideas into practical outcomes. I'm currently seeking a Summer 2027 internship in business analysis, consulting, strategy and operations, project management, marketing or related fields.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SELECTED WORK: every project uses the same layout.
+     To add one, copy an <article> block and change the text. -->
+<style>
+#work{padding-top:0}
+#work h2{margin-bottom:28px}
+article{display:grid;grid-template-columns:260px 1fr;gap:12px 48px;padding:36px 0;border-top:1px solid var(--line)}
+article:last-child{padding-bottom:0}
+.meta{color:var(--soft);font-size:15px}
+.meta b{display:block;color:var(--accent);font-weight:600;font-size:16px}
+h3{font-size:25px}
+article li{padding-left:20px;position:relative;margin-top:12px;max-width:74ch}
+article li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.link{display:inline-block;margin-top:14px;padding:8px 0;color:var(--accent);font-weight:600}
+@media(max-width:760px){article{grid-template-columns:1fr}}
+</style>
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+
+    <article>
+      <p class="meta"><b>Student Consultant</b>4-person team<br>May – Aug 2026</p>
+      <div>
+        <h3>Turtle Island Charity</h3>
+        <ul>
+          <li>Delivered a live desktop and mobile website relaunch for an Indigenous-led Canadian nonprofit empowering Indigenous youth, as part of a 4-person consulting team, launching on Wix within 4 weeks of scope confirmation</li>
+          <li>Led client meetings and requirements gathering, translating client goals and design references into approved website requirements and recommendations</li>
+          <li>Owned the ReconciliACTION and Reconciliation Mandate pages, redesigning them through 3 prototype iterations</li>
+          <li>Built an interactive timeline of 10 events spanning 1497 to 2026, replacing long passages of text with content visitors can explore step by step</li>
+          <li>Designed donation, volunteer and partnership calls to action, supported by impact statistics and a community testimonial carousel</li>
+        </ul>
+        <a class="link" href="https://www.turtleislandcharity.com/">View the live site</a>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Marketing Coordinator</b>University of Toronto<br>Nov 2026 – Present</p>
+      <div>
+        <h3>utmONE Scholars Collective</h3>
+        <ul>
+          <li>Manage the collective's social media presence and promotional materials, increasing awareness of club events, initiatives and academic resources among University of Toronto Mississauga students</li>
+          <li>Design posters and graphics in Canva for events, recurring content series and member recruitment campaigns</li>
+          <li>Plan, create and publish Instagram content, coordinating with the executive team to align content with organizational priorities and maintain a consistent visual identity</li>
+          <li>Monitor account performance to guide content decisions, contributing to team growth of 27.4% in views (54,790), 12.5% in followers (558) and 34.3% in monthly viewers (8,400)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Organizational Studies coursework</b>7-person team<br>Dec 2026</p>
+      <div>
+        <h3>Organizational Behaviour Analysis of TD Bank</h3>
+        <ul>
+          <li>Led a seven-person team that diagnosed three organizational behaviour challenges at TD Bank: sales-incentive pressure, employee voice and ethical climate, and workplace stress and burnout</li>
+          <li>Co-led the root-cause analysis of employee silence and ethical climate, grounding recommendations in academic and industry research</li>
+          <li>Built implementation roadmaps that specify timelines and effectiveness measures for the recommended changes</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Data Analysis coursework</b>4-person team<br>Dec 2026</p>
+      <div>
+        <h3>Exercise, Sleep and Self-Reported Mental Health</h3>
+        <ul>
+          <li>Designed and administered a survey of 34 second- and third-year undergraduates, then cleaned, coded and validated the data in Excel with a documented codebook and cleaning log</li>
+          <li>Ran descriptive statistics, Pearson correlation and multiple regression to examine how weekly exercise and sleep relate to self-reported mental health</li>
+          <li>Presented the findings in a research report, data visualizations and a team presentation, translating statistical results into practical recommendations for student wellness programs</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Case Competitor</b>3-person team<br>Nov 2026</p>
+      <div>
+        <h3>GM Canada Marketing Campaign</h3>
+        <ul>
+          <li>Built an integrated marketing campaign for GM Canada in the DEMA × Canadian Marketing League case competition, aimed at newcomer families considering a compact SUV</li>
+          <li>Developed the audience positioning, selected the channels and shaped the campaign messaging as a team, connecting each decision to the target audience</li>
+          <li>Presented the full campaign proposal to the judging panel</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>IT Consulting coursework</b>Case analysis<br>Jul 2026</p>
+      <div>
+        <h3>Momenta Strategic Case Analysis</h3>
+        <ul>
+          <li>Assessed Momenta's competitive position in autonomous-driving AI, an industry where regulation, technology and partnerships all shape how companies compete</li>
+          <li>Applied PESTLE to scan the external environment, MECE issue trees to structure the problem, and Porter's Five Forces and 3C analysis to examine competitors and customers</li>
+          <li>Evaluated four strategic alternatives and recommended a phased, OEM-first strategy that builds manufacturer partnerships before expanding into platform offerings</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Information Systems coursework</b>5-person team<br>Apr 2026</p>
+      <div>
+        <h3>Information System Design for a Canadian Nonprofit</h3>
+        <ul>
+          <li>Led a five-person team designing an information system for a nonprofit whose fragmented data limited visibility across its branches</li>
+          <li>Translated project requirements into an entity-relationship diagram and prototypes, setting out how the proposed system would organize the nonprofit's data</li>
+          <li>Evaluated platforms on organizational fit, cost, scalability and PIPEDA privacy compliance, and recommended Salesforce Nonprofit Cloud as the strongest option</li>
+        </ul>
+      </div>
+    </article>
+
+    <article>
+      <p class="meta"><b>Digital Marketing coursework</b>4-person team<br>Dec 2025</p>
+      <div>
+        <h3>ASOS Surveillance Pricing Feasibility</h3>
+        <ul>
+          <li>Evaluated the feasibility of surveillance pricing for ASOS using 40+ academic, industry and regulatory sources, benchmarking its pricing against Zara, H&amp;M and Shein</li>
+          <li>Designed a three-stage rollout covering data inputs, target segments and success criteria, keeping personalization at the discount layer to limit fairness and regulatory risk</li>
+          <li>Built a risk mitigation plan and a 3-, 6- and 9-month review framework with KPIs and a go/no-go decision point, recommending a limited, transparency-first implementation</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<!-- CONTACT -->
+<style>
+footer{background:var(--navy);color:#fff;padding:64px 0 40px}
+footer h2{margin-bottom:14px}
+footer .lead{font-size:19px;max-width:62ch}
+footer small{display:block;margin-top:48px;font-size:14px;color:#c3cee0}
+</style>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead">I'd love to hear about Summer 2027 opportunities, and I'm always happy to talk through any of the work above. Email is the best way to reach me, and I'm also on LinkedIn.</p>
+    <div class="buttons">
+      <a class="button main" href="mailto:meilun.tan@outlook.com">meilun.tan@outlook.com</a>
+      <a class="button" href="https://www.linkedin.com/in/mei-lun-tan">LinkedIn</a>
+    </div>
+    <small>Mei Lun Tan, Greater Toronto Area, Ontario</small>
+  </div>
+</footer>
+
+</body>
+</html>
